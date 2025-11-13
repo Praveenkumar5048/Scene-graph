@@ -1,7 +1,6 @@
 # Scene Graph Generation – Computer Vision Project
 
 This project performs **Scene Graph Generation (SGG)** on images by detecting objects and predicting relationships (e.g., *man riding horse*, *cup on table*).  
-It uses a pre-trained model and runs inference directly on sample images.
 
 ---
 
